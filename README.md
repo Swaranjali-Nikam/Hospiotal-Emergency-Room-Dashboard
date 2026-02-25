@@ -8,7 +8,7 @@ This end-to-end project demonstrates how raw healthcare data can be transformed 
 - To design a visually intuitive and interactive healthcare dashboard that helps stakeholders monitor ER performance, patient demographics, and departmental workload for better decision-making.
 
 ## Dataset Used
--Synthetic hospital emergency room dataset containing patient visits, demographics, wait times, admission status, and department information.
+- Synthetic hospital emergency room dataset containing patient visits, demographics, wait times, admission status, and department information.
 - <a href="https://github.com/Swaranjali-Nikam/Hospiotal-Emergency-Room-Dashboard/blob/main/Hospital%20Emergency%20Room%20Data.csv">Dataset</a>
 
 ## 📊 Key Insights & Features
