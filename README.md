@@ -7,7 +7,7 @@ This end-to-end project demonstrates how raw healthcare data can be transformed 
 ## 🎯 Objectives
 - To design a visually intuitive and interactive healthcare dashboard that helps stakeholders monitor ER performance, patient demographics, and departmental workload for better decision-making.
 
-## Dataset Used
+## 🗂 Dataset Used
 - Synthetic hospital emergency room dataset containing patient visits, demographics, wait times, admission status, and department information.
 - <a href="https://github.com/Swaranjali-Nikam/Hospiotal-Emergency-Room-Dashboard/blob/main/Hospital%20Emergency%20Room%20Data.csv">Dataset</a>
 
@@ -27,7 +27,7 @@ This end-to-end project demonstrates how raw healthcare data can be transformed 
 - KPI Cards & Sparklines
 - Slicers (Month & Year Filters)
   
-  ## Dashboard
+  ## 📊 Dashboard
   <img width="1420" height="650" alt="Final Dashborad of hospital emergency room" src="https://github.com/user-attachments/assets/f5f2886f-a5c6-48dc-8a87-e8502636d432" />
 
 ## 🚀 Key Learnings
